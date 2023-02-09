@@ -28,16 +28,23 @@ Welcome to the CodeCatchers wiki!
 ```diff
 + Project Part 0 
 ```
-   - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
+- [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
+```diff
 + Project Part 1
+```
 
+```diff
 + Project Part 2 -- Preparation
+```
 Product Backlog purple
 User Interface Mockups and StoryBoard Sequences
 Object-Oriented Analysis
 
+```diff
 + Project Part 3 -- Half-Way Checkpoint
- 
-+ Project Part 4 -- Final Checkpoint
+```
 
+```diff
++ Project Part 4 -- Final Checkpoint
+```
