@@ -7,7 +7,7 @@ _Met online Sunday afternoon to do project planning_
 * [x] Mathew
 * [x] Noah G
 * [x] Kyle
-* [x] Noah
+* [x] Noah S
 
 ## Goals
 * [x] Understand expectations of Project Part 2
