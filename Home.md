@@ -7,7 +7,7 @@ _Welcome to the CodeCatchers wiki!_
 | Zhashe          | zhasheke      |
 | Mathew Maki     | mrmaki        |
 | Noah Eglauer    | neglauer      |
-| Kyle            | kkarpysh      |
+| Kyle Karpyshyn  | kkarpysh      |
 | Noah 2          | nmsilva       |
 
 ## Meeting Minutes
