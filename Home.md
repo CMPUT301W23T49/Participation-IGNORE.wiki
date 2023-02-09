@@ -1,12 +1,4 @@
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
-
-Welcome to the CodeCatchers wiki!
+_Welcome to the CodeCatchers wiki!_
 
 ## Group Members
 |     Name        |     CCID      |
