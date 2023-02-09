@@ -9,6 +9,8 @@
 
 ## Goals
 * [x] Create Github
+* [x] Create Discord
+* [x] Create Google Drive
 
 ## Takeaways
 * First meeting with TA. Recurring meetings after every Tuesday lab.
