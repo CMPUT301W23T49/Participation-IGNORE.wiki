@@ -44,11 +44,13 @@ _Worth: 8%_
 - Object-Oriented Analysis
 
 ```diff
-- Project Part 3 -- Half-Way Checkpoint 
++ Project Part 3 -- Half-Way Checkpoint 
 ```
 _Worth: 12%_
+* [ ] Due: Mon, March 13, 2023
 
 ```diff
-- Project Part 4 -- Final Checkpoint (Worth: 20%)
++ Project Part 4 -- Final Checkpoint (Worth: 20%)
 ```
 _Worth: 20%_
+* [ ] Due: Mon, April 3, 2023
