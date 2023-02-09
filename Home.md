@@ -15,9 +15,9 @@ Welcome to the CodeCatchers wiki!
 * 07-Mar-2023
 
 ## Project Milestones
-*** Part 1**
+* Part 1
 > Team
-*** Part 2**
+* Part 2
 > Product Backlog
 > User Interface Mockups and StoryBoard Sequences
 > Object-Oriented Analysis
