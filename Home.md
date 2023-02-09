@@ -21,13 +21,14 @@ _Welcome to the CodeCatchers wiki!_
 + Project Part 0 (Worth: Required)
 ```
 _Worth: Required_
-* [x] Due: Fri, January 20, 2023
+* [x] Due: Fri, Jan 20, 2023
 - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ```diff
 + Project Part 1 
 ```
 _Worth: Required_
+* [x] Due: Fri, Feb 3, 2023
 - Class project name: Code Catchers
 - Make a public git repository 
 - Create a doc/ directory in your repository, create a team.txt file within doc/, and have each of your team members make a distinct, versioned edit to that file. For each member, that edit must be a line with their CCID and GitHub username separated by a space.
@@ -37,6 +38,7 @@ _Worth: Required_
 + Project Part 2 -- Preparation 
 ```
 _Worth: 8%_
+* [] Due: Mon, Feb 13, 2023
 - Product Backlog purple
 - User Interface Mockups and StoryBoard Sequences
 - Object-Oriented Analysis
