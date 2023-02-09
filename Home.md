@@ -27,7 +27,7 @@ Welcome to the CodeCatchers wiki!
 ## Project Milestones
 
 Project Part 0
-<code style="color : Orangered">Project Part 0</code>
+<code style="color : orangered">Project Part 0</code>
   - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ### Project Part 1 
