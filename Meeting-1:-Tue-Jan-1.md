@@ -7,6 +7,9 @@
 * [x] Kyle
 * [x] Noah
 
+## Goals
+* [x] Create Github
+* [x] Create Figma
 
 ## Takeaways
 * First meeting with TA. Recurring meetings after every Tuesday lab.
