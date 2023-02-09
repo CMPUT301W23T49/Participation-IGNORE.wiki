@@ -1,1 +1,3 @@
-FFF
+## Attendance
+
+* [x] Josie
