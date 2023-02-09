@@ -1,3 +1,5 @@
+_Met online Sunday afternoon to do project planning_
+
 ## Attendance
 
 * [x] Josie
