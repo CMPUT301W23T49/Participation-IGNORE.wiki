@@ -4,7 +4,7 @@
 ! text in orange
 # text in gray
 @@ text in purple (and bold)@@
-```
+
 
 Welcome to the CodeCatchers wiki!
 
