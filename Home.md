@@ -27,7 +27,7 @@ Welcome to the CodeCatchers wiki!
 ## Project Milestones
 ```diff
 + Project Part 0 
-
+```
 [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 + Project Part 1
@@ -40,4 +40,4 @@ Object-Oriented Analysis
 + Project Part 3 -- Half-Way Checkpoint
  
 + Project Part 4 -- Final Checkpoint
-```
+
