@@ -38,7 +38,7 @@ _Worth: Required_
 + Project Part 2 -- Preparation 
 ```
 _Worth: 8%_
-* [] Due: Mon, Feb 13, 2023
+* [ ] Due: Mon, Feb 13, 2023
 - Product Backlog purple
 - User Interface Mockups and StoryBoard Sequences
 - Object-Oriented Analysis
