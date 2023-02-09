@@ -20,12 +20,13 @@ _Welcome to the CodeCatchers wiki!_
 ```diff
 + Project Part 0 (Worth: Required)
 ```
+_Worth: Required_
 - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ```diff
 + Project Part 1 
 ```
-_(Worth: Required)_
+_Worth: Required_
 - Class project name: Code Catchers
 - Make a public git repository 
 - Create a doc/ directory in your repository, create a team.txt file within doc/, and have each of your team members make a distinct, versioned edit to that file. For each member, that edit must be a line with their CCID and GitHub username separated by a space.
@@ -34,7 +35,7 @@ _(Worth: Required)_
 ```diff
 + Project Part 2 -- Preparation 
 ```
-_(Worth: 8%)_
+_Worth: 8%_
 - Product Backlog purple
 - User Interface Mockups and StoryBoard Sequences
 - Object-Oriented Analysis
@@ -42,9 +43,9 @@ _(Worth: 8%)_
 ```diff
 - Project Part 3 -- Half-Way Checkpoint 
 ```
-_(Worth: 12%)_
+_Worth: 12%_
 
 ```diff
 - Project Part 4 -- Final Checkpoint (Worth: 20%)
 ```
-_(Worth: 20%)_
+_Worth: 20%_
