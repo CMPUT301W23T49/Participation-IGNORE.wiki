@@ -5,7 +5,7 @@
 * [x] Mathew
 * [x] Noah G
 * [x] Kyle
-* [x] Noah
+* [x] Noah S
 
 
 ## Goals
