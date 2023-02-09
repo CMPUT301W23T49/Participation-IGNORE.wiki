@@ -11,9 +11,9 @@ Welcome to the CodeCatchers wiki!
 | Noah 2          | nmsilva       |
 
 ## Meeting Minutes
-* [Meeting 1: Tues-Jan-31-2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
-* [Meeting 2: Sun--Feb-5--2023]()
-* [Meeting 3: Tues-Feb-7-2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-2:-Tue-Feb-7)
+* [Meeting 1: Tues Jan 31, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
+* [Meeting 2: Sun Feb 5, 2023]()
+* [Meeting 3: Tues Feb 7, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-2:-Tue-Feb-7)
 
 
 ## Project Milestones
