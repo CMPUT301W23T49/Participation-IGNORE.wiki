@@ -1,6 +1,6 @@
 # Cͨoͦdͩeͤ Cͨaͣᴛⷮcͨhͪeͤrͬs͛                                                                                              
                                                                                                                   
-_Welcome to the CodeCatchers wiki!_ ¯\_( ͡❛ ͜ʖ ͡❛)_/¯
+¯\_( ͡❛ ͜ʖ ͡❛)_/¯ _Welcome to the CodeCatchers wiki!_ 
 
 ## Group Members
 |     Name        |     CCID      |
