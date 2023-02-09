@@ -8,6 +8,6 @@
 * [x] Noah
 
 
-Takeaways
+## Takeaways
 * First meeting with TA. Recurring meetings after every Tuesday lab.
 * Make sure to document meeting minutes every meeting from now on
