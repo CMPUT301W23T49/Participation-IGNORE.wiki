@@ -28,7 +28,7 @@ Welcome to the CodeCatchers wiki!
 ```diff
 + Project Part 0 
 ```
-[Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
+  - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 + Project Part 1
 
