@@ -37,9 +37,9 @@ Welcome to the CodeCatchers wiki!
 ```diff
 + Project Part 2 -- Preparation
 ```
-Product Backlog purple
-User Interface Mockups and StoryBoard Sequences
-Object-Oriented Analysis
+- Product Backlog purple
+- User Interface Mockups and StoryBoard Sequences
+- Object-Oriented Analysis
 
 ```diff
 - Project Part 3 -- Half-Way Checkpoint
