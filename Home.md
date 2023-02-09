@@ -21,7 +21,7 @@ Welcome to the CodeCatchers wiki!
 > [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 * Part 1
-> Team
+> * Team
 * Part 2
 > Product Backlog
 > User Interface Mockups and StoryBoard Sequences
