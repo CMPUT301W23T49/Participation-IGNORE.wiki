@@ -8,7 +8,7 @@ _Welcome to the CodeCatchers wiki!_
 | Mathew Maki     | mrmaki        |
 | Noah Eglauer    | neglauer      |
 | Kyle Karpyshyn  | kkarpysh      |
-| Noah 2          | nmsilva       |
+| Noah Silva      | nmsilva       |
 
 ## Meeting Minutes
 * [Meeting 1: Tues Jan 31, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
