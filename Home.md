@@ -42,9 +42,9 @@ User Interface Mockups and StoryBoard Sequences
 Object-Oriented Analysis
 
 ```diff
-+ Project Part 3 -- Half-Way Checkpoint
+- Project Part 3 -- Half-Way Checkpoint
 ```
 
 ```diff
-+ Project Part 4 -- Final Checkpoint
+- Project Part 4 -- Final Checkpoint
 ```
