@@ -17,6 +17,8 @@ Welcome to the CodeCatchers wiki!
 
 
 ## Project Milestones
+* Project Part 0
+
 * Part 1
 > Team
 * Part 2
