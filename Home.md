@@ -21,7 +21,7 @@ _Welcome to the CodeCatchers wiki!_
 + Project Part 0 (Worth: Required)
 ```
 _Worth: Required_
-[X] Due: Fri, January 20, 2023
+[x] Due: Fri, January 20, 2023
 - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ```diff
