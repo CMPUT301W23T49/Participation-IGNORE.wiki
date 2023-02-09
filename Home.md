@@ -11,7 +11,7 @@ Welcome to the CodeCatchers wiki!
 | Noah 2          | nmsilva       |
 
 ## Meeting Minutes
-* 31-Feb-2023
+* [Tues-Jan-31-2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-1:-Tue-Jan-1)
 * 07-Mar-2023
 
 ## Project Milestones
