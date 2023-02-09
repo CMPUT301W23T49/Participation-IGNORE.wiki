@@ -1,5 +1,3 @@
-# 🅲🅾🅳🅴 🅲🅰🆃🅲🅷🅴🆁🆂  
-# Ⓒⓞⓓⓔ Ⓒⓐⓣⓒⓗⓔⓡⓢ 
 # Cͨoͦdͩeͤ Cͨaͣᴛⷮcͨhͪeͤrͬs͛                                                                                              
                                                                                                                   
 _Welcome to the CodeCatchers wiki!_
