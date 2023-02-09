@@ -9,3 +9,5 @@ Welcome to the CodeCatchers wiki!
 | Noah Eglauer    | neglauer      |
 | Kyle            | kkarpysh      |
 | Noah 2          | nmsilva       |
+
+## Meeting Minutes
