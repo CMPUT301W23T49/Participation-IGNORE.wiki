@@ -20,7 +20,7 @@ _Welcome to the CodeCatchers wiki!_
 
 ## ◉ Project Milestones
 ```diff
-+ Project Part 0 (Worth: Required)
++ Project Part 0
 ```
 _Worth: Required_
 * [x] Due: Fri, Jan 20, 2023
