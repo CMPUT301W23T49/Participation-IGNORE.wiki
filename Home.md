@@ -2,7 +2,7 @@
                                                                                                                   
 _Welcome to the CodeCatchers wiki!_ 
 
-## ⇝ Group Members
+## ↬ Group Members
 |     Name        |     CCID      |
 | --------------- | ------------- |
 | Josie Matalski  | jmatalsk      |
