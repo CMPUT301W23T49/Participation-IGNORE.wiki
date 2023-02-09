@@ -26,9 +26,9 @@ Welcome to the CodeCatchers wiki!
 
 ## Project Milestones
 ```diff
-+ Project Part 0 ```
++ Project Part 0 
 [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
-```diff
+
 + Project Part 1 ```
 
 Project Part 2 -- Preparation
