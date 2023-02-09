@@ -1,5 +1,6 @@
 Welcome to the CodeCatchers wiki!
 
+# Group Members
 |     Name        |     CCID      |
 | Josie Matalski  | jmatalsk      |
 | Zhashe          | zhasheke      |
