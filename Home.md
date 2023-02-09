@@ -25,11 +25,8 @@ Welcome to the CodeCatchers wiki!
 
 
 ## Project Milestones
-
+```diff
 Project Part 0
-
-$${\color{orange}Orange}$$
-
   - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ### Project Part 1 
@@ -45,3 +42,4 @@ $${\color{orange}Orange}$$
   -
 ### Project Part 4 -- Final Checkpoint
   -
+```
