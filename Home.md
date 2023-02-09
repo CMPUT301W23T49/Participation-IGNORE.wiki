@@ -18,12 +18,12 @@ _Welcome to the CodeCatchers wiki!_
 
 ## Project Milestones
 ```diff
-+ Project Part 0 
++ Project Part 0 (Worth: Required)
 ```
 - [Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 ```diff
-+ Project Part 1
++ Project Part 1 (Worth: Required)
 ```
 - Class project name: Code Catchers
 - Make a public git repository 
@@ -31,16 +31,16 @@ _Welcome to the CodeCatchers wiki!_
 
 
 ```diff
-+ Project Part 2 -- Preparation
++ Project Part 2 -- Preparation (Worth: 8%)
 ```
 - Product Backlog purple
 - User Interface Mockups and StoryBoard Sequences
 - Object-Oriented Analysis
 
 ```diff
-- Project Part 3 -- Half-Way Checkpoint
+- Project Part 3 -- Half-Way Checkpoint (Worth: 12%)
 ```
 
 ```diff
-- Project Part 4 -- Final Checkpoint
+- Project Part 4 -- Final Checkpoint (Worth: 20%)
 ```
