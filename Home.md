@@ -1,4 +1,3 @@
-# 🄲🄾🄳🄴 🄲🄰🅃🄲🄷🄴🅁🅂  
 # 🅲🅾🅳🅴 🅲🅰🆃🅲🅷🅴🆁🆂                                                                                                 
                                                                                                                   
 _Welcome to the CodeCatchers wiki!_
