@@ -18,7 +18,7 @@ Welcome to the CodeCatchers wiki!
 
 ## Project Milestones
 
-Markup: * Project Part 0
+* Project Part 0
            *[Teams](https://github.com/CMPUT301W23T49/CodeCatchers/blob/master/team.txt)
 
 * Part 1
