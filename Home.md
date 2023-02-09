@@ -2,7 +2,7 @@
                                                                                                                   
 _Welcome to the CodeCatchers wiki!_ 
 
-## ◎ Group Members
+## ◉ Group Members
 |           Name            |     CCID      |
 | ------------------------- | ------------- |
 | Josie Matalski            | jmatalsk      |
@@ -18,7 +18,7 @@ _Welcome to the CodeCatchers wiki!_
 * [Meeting 3: Tues Feb 7, 2023](https://github.com/CMPUT301W23T49/CodeCatchers/wiki/Meeting-2:-Tue-Feb-7)
 
 
-## ◎ Project Milestones
+## ◉ Project Milestones
 ```diff
 + Project Part 0 (Worth: Required)
 ```
