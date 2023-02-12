@@ -2,7 +2,7 @@ Main menu
 
 ![Main Menu](https://user-images.githubusercontent.com/73564799/218340976-bf744f7f-b93c-4a83-b322-c7164142f140.png)
 
-User clicks on "Scan QR Code" in the main menu, which opens camera:
+User clicks on "Scan QR Code" in the main menu, which opens up the camera:
 
 ![Scan QR Screen 1](https://user-images.githubusercontent.com/73564799/218341029-ca0ef98a-a151-410e-8436-4270bd65aa65.png)
 
