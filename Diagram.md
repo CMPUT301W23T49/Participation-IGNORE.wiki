@@ -42,6 +42,35 @@ The user clicks on CoolUsernameMan19's monster "CoolMonsterName," and can now se
 
 ![Other Person's Monster](https://user-images.githubusercontent.com/73564799/218341770-9e120988-5c0c-475c-a692-a2d877d054a7.png)
 
+If the user returns to the "Social" sub-menu and clicks on "Browse for Monsters" this screen is displayed, showing all monsters and their associated scores. They can be sorted by how close they are to the user, and by highest/lowest score.
+
+![Browse Codes](https://user-images.githubusercontent.com/73564799/218341937-2dd77ddf-e4ea-4c3c-bfa7-2fb805f32957.png)
+
+The user clicks on the "AlienMonster" monster, which brings up a screen that shows its approximate address, an option to show it on the map, and how many people have also caught the same monster:
+
+![Selected Monster from Search](https://user-images.githubusercontent.com/73564799/218342051-5e80e068-1b6d-4c4c-a2ab-a663f1fc5141.png)
+
+If the user clicks on "Open in map" from the previous screen, a map is displayed with a golden pin indicating the location of the monster they are viewing:
+
+![Map From Monster View Screen](https://user-images.githubusercontent.com/73564799/218342116-9f5da69f-496b-4381-bac3-2889cf34d183.png)
+
+If the user returns to the "Social" sub-menu and clicks on "Leaderboards" this screen is displayed: 
+It shows the global rankings of users by the combined score of all of their monsters:
+
+![Leaderboard - High Score (1)](https://user-images.githubusercontent.com/73564799/218342223-d44a9bb3-2079-45ab-a333-4dc4f4a0f024.png)
+
+The icon in the top right can be clicked in order to change the leaderboards to show the rankings of users by how many unique monsters they have caught:
+
+![Leaderboard - Unique](https://user-images.githubusercontent.com/73564799/218342260-28dd01e9-83a3-4bc1-bf52-2d581bef5f16.png)
+
+If the user returns to the "Social" sub-menu and clicks on "My Profile" this screen is displayed:
+It shows the user's own username, score, number of monsters, socials and their monsters themselves:
+
+![User profile](https://user-images.githubusercontent.com/73564799/218342303-5b62ae0b-cc0a-4ab8-8e87-1db4faa83b5c.png)
+
+
+
+
 Code Catchers - Whole Diagram (All Mockups)
 ![Whole Diagram](https://user-images.githubusercontent.com/73564799/218340932-34e1fad8-60d3-4284-8f52-28b684072a52.png)
 
