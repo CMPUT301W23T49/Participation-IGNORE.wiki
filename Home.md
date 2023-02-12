@@ -42,7 +42,7 @@ _Worth: Required_
 _Worth: 8%_
 * [ ] Due: Mon, Feb 13, 2023
 - Product Backlog purple
-- [User Interface Mockups and StoryBoard Sequences](https://github.com/CMPUT301W23T49/Participation-IGNORE/wiki/Diagram) 
+- [User Interface Mockups and StoryBoard Sequences](https://github.com/CMPUT301W23T49/Participation-IGNORE/wiki/Storyboard-&-Diagram) 
 - Object-Oriented Analysis
 
 ```diff
