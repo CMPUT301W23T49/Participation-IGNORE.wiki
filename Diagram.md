@@ -38,7 +38,7 @@ The user clicks on CoolUsernameMan19's name, which displays this view that conta
 
 ![Other Person's Profile](https://user-images.githubusercontent.com/73564799/218341650-ab56ed93-895a-40e8-bea6-7210290bc114.png)
 
-The user clicks on CoolUsernameMan19's monster "CoolMonsterName," and can now see an expanded view of the monster. It displays the monster's point value, a button linking to its location the map, and its comments. 
+The user clicks on CoolUsernameMan19's monster "CoolMonsterName," and can now see an expanded view of the monster. It displays the monster's point value, a button linking to its location the map and/or an image of the code, and its comments. 
 
 ![Other Person's Monster](https://user-images.githubusercontent.com/73564799/218341770-9e120988-5c0c-475c-a692-a2d877d054a7.png)
 
@@ -68,8 +68,32 @@ It shows the user's own username, score, number of monsters, socials and their m
 
 ![User profile](https://user-images.githubusercontent.com/73564799/218342303-5b62ae0b-cc0a-4ab8-8e87-1db4faa83b5c.png)
 
+If the user clicks on the gear icon in the top-right of the previous screen, this settings menu is displayed:
+The user can alter their info and then decide to save and continue, or hit the arrow in the top-left to return.
 
+![User Settings (If user hits settings icon on User Profile screen)](https://user-images.githubusercontent.com/73564799/218342327-6e7feb5f-6dcd-45ac-9f37-face15ca3ac5.png)
 
+If the user goes back to their profile and clicks on one of the monsters, the monster's information is displayed:
+The user can see a settings icon, the monster's score, image, comments, and an icon that takes the user to another screen that shows the address and photo of the object/location (if the user had opted-in to record such data):
+
+![Viewing Owned Monster](https://user-images.githubusercontent.com/73564799/218342402-e3bc127c-e040-4f6b-8bb5-2f2f390680b8.png)
+
+This is displayed if the user clicks on the settings icon:
+The user can choose to delete the monster if they wish.
+
+![Pressing Settings on Monster](https://user-images.githubusercontent.com/73564799/218342541-835a2bd4-4e33-492e-a66d-fafb1b0db749.png)
+
+This is the screen shown if the user clicks on the pin icon on the monster's information page, displaying the information that the user had opted-in to record:
+
+![Geolocation info (self)](https://user-images.githubusercontent.com/73564799/218342555-bf2604e6-d3f3-4f59-9bed-ed3ad60c3cf2.png)
+
+User clicks on "Map" in the main menu, which presents this map, that shows pins of nearby monsters:
+
+![Map Button](https://user-images.githubusercontent.com/73564799/218342617-f0455600-f061-42ab-ac32-c66ca0a0b369.png)
+
+If a user clicks on a pin, the screen dims and displays an information box showing what monster is available on the pin they clicked:
+
+![Map View (Selected icon)](https://user-images.githubusercontent.com/73564799/218342637-554fae83-9cee-4ed3-a258-ae934bf9d231.png)
 
 Code Catchers - Whole Diagram (All Mockups)
 ![Whole Diagram](https://user-images.githubusercontent.com/73564799/218340932-34e1fad8-60d3-4284-8f52-28b684072a52.png)
